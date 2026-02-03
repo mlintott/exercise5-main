@@ -126,6 +126,7 @@ MonoBehaviour:
   arrowSpeed: 8
   shootDelay: 0.3
   cooldown: 2
+  initialAttackDelay: 0
 --- !u!58 &7210205519507507635
 CircleCollider2D:
   m_ObjectHideFlags: 0
